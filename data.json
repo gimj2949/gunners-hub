@@ -7,7 +7,7 @@
       "count": 380,
       "first": "2026-08-21",
       "last": "2027-05-30",
-      "played": 158
+      "played": 159
     },
     "competition": {
       "id": 2021,
@@ -10274,7 +10274,7 @@
         "matchday": 16,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-20T15:59:48Z",
+        "lastUpdated": "2026-12-20T19:25:05Z",
         "homeTeam": {
           "id": 397,
           "name": "Brighton & Hove Albion FC",
@@ -10340,7 +10340,7 @@
         "matchday": 16,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-20T16:05:08Z",
+        "lastUpdated": "2026-12-20T19:25:06Z",
         "homeTeam": {
           "id": 351,
           "name": "Nottingham Forest FC",
@@ -10406,7 +10406,7 @@
         "matchday": 16,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-20T16:03:00Z",
+        "lastUpdated": "2026-12-20T19:25:06Z",
         "homeTeam": {
           "id": 71,
           "name": "Sunderland AFC",
@@ -10468,11 +10468,11 @@
         },
         "id": 560699,
         "utcDate": "2026-12-20T16:30:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 16,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-20T00:20:30Z",
+        "lastUpdated": "2026-12-20T19:25:06Z",
         "homeTeam": {
           "id": 57,
           "name": "Arsenal FC",
@@ -10488,15 +10488,15 @@
           "crest": "https://crests.football-data.org/66.png"
         },
         "score": {
-          "winner": null,
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 3,
+            "away": 2
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 1
           }
         },
         "odds": {
@@ -23591,15 +23591,15 @@
               "tla": "ARS",
               "crest": "https://crests.football-data.org/57.png"
             },
-            "playedGames": 15,
+            "playedGames": 16,
             "form": null,
-            "won": 10,
+            "won": 11,
             "draw": 4,
             "lost": 1,
-            "points": 34,
-            "goalsFor": 25,
-            "goalsAgainst": 12,
-            "goalDifference": 13
+            "points": 37,
+            "goalsFor": 28,
+            "goalsAgainst": 14,
+            "goalDifference": 14
           },
           {
             "position": 2,
@@ -23952,15 +23952,15 @@
               "tla": "MUN",
               "crest": "https://crests.football-data.org/66.png"
             },
-            "playedGames": 15,
+            "playedGames": 16,
             "form": null,
             "won": 2,
             "draw": 5,
-            "lost": 8,
+            "lost": 9,
             "points": 11,
-            "goalsFor": 19,
-            "goalsAgainst": 32,
-            "goalDifference": -13
+            "goalsFor": 21,
+            "goalsAgainst": 35,
+            "goalDifference": -14
           }
         ]
       }
