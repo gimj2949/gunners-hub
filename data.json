@@ -7,7 +7,7 @@
       "count": 380,
       "first": "2026-08-21",
       "last": "2027-05-30",
-      "played": 165
+      "played": 167
     },
     "competition": {
       "id": 2021,
@@ -10930,11 +10930,11 @@
         },
         "id": 560710,
         "utcDate": "2026-12-26T17:30:00Z",
-        "status": "IN_PLAY",
+        "status": "FINISHED",
         "matchday": 17,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-26T18:23:48Z",
+        "lastUpdated": "2026-12-26T19:30:28Z",
         "homeTeam": {
           "id": 322,
           "name": "Hull City AFC",
@@ -10950,10 +10950,10 @@
           "crest": "https://crests.football-data.org/64.png"
         },
         "score": {
-          "winner": "AWAY_TEAM",
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": 0,
+            "home": 1,
             "away": 1
           },
           "halfTime": {
@@ -10996,11 +10996,11 @@
         },
         "id": 560707,
         "utcDate": "2026-12-26T20:00:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 17,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-26T00:20:28Z",
+        "lastUpdated": "2026-12-26T22:05:08Z",
         "homeTeam": {
           "id": 67,
           "name": "Newcastle United FC",
@@ -11016,15 +11016,15 @@
           "crest": "https://crests.football-data.org/65.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 2
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 2
           }
         },
         "odds": {
@@ -23660,6 +23660,25 @@
           {
             "position": 2,
             "team": {
+              "id": 65,
+              "name": "Manchester City FC",
+              "shortName": "Man City",
+              "tla": "MCI",
+              "crest": "https://crests.football-data.org/65.png"
+            },
+            "playedGames": 17,
+            "form": null,
+            "won": 10,
+            "draw": 4,
+            "lost": 3,
+            "points": 34,
+            "goalsFor": 34,
+            "goalsAgainst": 22,
+            "goalDifference": 12
+          },
+          {
+            "position": 3,
+            "team": {
               "id": 397,
               "name": "Brighton & Hove Albion FC",
               "shortName": "Brighton Hove",
@@ -23677,7 +23696,7 @@
             "goalDifference": 25
           },
           {
-            "position": 3,
+            "position": 4,
             "team": {
               "id": 64,
               "name": "Liverpool FC",
@@ -23687,32 +23706,13 @@
             },
             "playedGames": 17,
             "form": null,
-            "won": 9,
-            "draw": 5,
+            "won": 8,
+            "draw": 6,
             "lost": 3,
-            "points": 32,
+            "points": 30,
             "goalsFor": 24,
-            "goalsAgainst": 16,
-            "goalDifference": 8
-          },
-          {
-            "position": 4,
-            "team": {
-              "id": 65,
-              "name": "Manchester City FC",
-              "shortName": "Man City",
-              "tla": "MCI",
-              "crest": "https://crests.football-data.org/65.png"
-            },
-            "playedGames": 16,
-            "form": null,
-            "won": 9,
-            "draw": 4,
-            "lost": 3,
-            "points": 31,
-            "goalsFor": 32,
-            "goalsAgainst": 21,
-            "goalDifference": 11
+            "goalsAgainst": 17,
+            "goalDifference": 7
           },
           {
             "position": 5,
@@ -23774,25 +23774,6 @@
           {
             "position": 8,
             "team": {
-              "id": 67,
-              "name": "Newcastle United FC",
-              "shortName": "Newcastle",
-              "tla": "NEW",
-              "crest": "https://crests.football-data.org/67.png"
-            },
-            "playedGames": 16,
-            "form": null,
-            "won": 7,
-            "draw": 4,
-            "lost": 5,
-            "points": 25,
-            "goalsFor": 25,
-            "goalsAgainst": 21,
-            "goalDifference": 4
-          },
-          {
-            "position": 9,
-            "team": {
               "id": 322,
               "name": "Hull City AFC",
               "shortName": "Hull City",
@@ -23802,12 +23783,31 @@
             "playedGames": 17,
             "form": null,
             "won": 6,
-            "draw": 6,
-            "lost": 5,
-            "points": 24,
-            "goalsFor": 22,
+            "draw": 7,
+            "lost": 4,
+            "points": 25,
+            "goalsFor": 23,
             "goalsAgainst": 17,
-            "goalDifference": 5
+            "goalDifference": 6
+          },
+          {
+            "position": 9,
+            "team": {
+              "id": 67,
+              "name": "Newcastle United FC",
+              "shortName": "Newcastle",
+              "tla": "NEW",
+              "crest": "https://crests.football-data.org/67.png"
+            },
+            "playedGames": 17,
+            "form": null,
+            "won": 7,
+            "draw": 4,
+            "lost": 6,
+            "points": 25,
+            "goalsFor": 26,
+            "goalsAgainst": 23,
+            "goalDifference": 3
           },
           {
             "position": 10,
