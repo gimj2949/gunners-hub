@@ -10600,11 +10600,11 @@
         },
         "id": 560702,
         "utcDate": "2026-12-26T12:30:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "matchday": 17,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-26T00:20:28Z",
+        "lastUpdated": "2026-12-26T13:44:52Z",
         "homeTeam": {
           "id": 58,
           "name": "Aston Villa FC",
@@ -10620,21 +10620,28 @@
           "crest": "https://crests.football-data.org/341.png"
         },
         "score": {
-          "winner": null,
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 0
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 0
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11446,
+            "name": "Robert Jones",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ]
       },
       {
         "area": {
@@ -10693,7 +10700,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11378,
+            "name": "Tony Harrington",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ]
       },
       {
         "area": {
@@ -10752,7 +10766,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 214210,
+            "name": "Thomas Kirk",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ]
       },
       {
         "area": {
@@ -10811,7 +10832,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 213813,
+            "name": "Sam Barrott",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ]
       },
       {
         "area": {
@@ -10870,7 +10898,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11327,
+            "name": "John Brooks",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ]
       },
       {
         "area": {
@@ -23668,24 +23703,43 @@
           {
             "position": 5,
             "team": {
+              "id": 58,
+              "name": "Aston Villa FC",
+              "shortName": "Aston Villa",
+              "tla": "AVL",
+              "crest": "https://crests.football-data.org/58.png"
+            },
+            "playedGames": 17,
+            "form": null,
+            "won": 7,
+            "draw": 7,
+            "lost": 3,
+            "points": 28,
+            "goalsFor": 31,
+            "goalsAgainst": 23,
+            "goalDifference": 8
+          },
+          {
+            "position": 6,
+            "team": {
               "id": 341,
               "name": "Leeds United FC",
               "shortName": "Leeds United",
               "tla": "LEE",
               "crest": "https://crests.football-data.org/341.png"
             },
-            "playedGames": 16,
+            "playedGames": 17,
             "form": null,
             "won": 7,
             "draw": 6,
-            "lost": 3,
+            "lost": 4,
             "points": 27,
             "goalsFor": 22,
-            "goalsAgainst": 12,
-            "goalDifference": 10
+            "goalsAgainst": 14,
+            "goalDifference": 8
           },
           {
-            "position": 6,
+            "position": 7,
             "team": {
               "id": 402,
               "name": "Brentford FC",
@@ -23702,25 +23756,6 @@
             "goalsFor": 29,
             "goalsAgainst": 17,
             "goalDifference": 12
-          },
-          {
-            "position": 7,
-            "team": {
-              "id": 58,
-              "name": "Aston Villa FC",
-              "shortName": "Aston Villa",
-              "tla": "AVL",
-              "crest": "https://crests.football-data.org/58.png"
-            },
-            "playedGames": 16,
-            "form": null,
-            "won": 6,
-            "draw": 7,
-            "lost": 3,
-            "points": 25,
-            "goalsFor": 29,
-            "goalsAgainst": 23,
-            "goalDifference": 6
           },
           {
             "position": 8,
