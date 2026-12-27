@@ -11062,11 +11062,11 @@
         },
         "id": 560706,
         "utcDate": "2026-12-27T14:00:00Z",
-        "status": "IN_PLAY",
+        "status": "TIMED",
         "matchday": 17,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-27T15:31:00Z",
+        "lastUpdated": "2026-12-27T01:32:00Z",
         "homeTeam": {
           "id": 1076,
           "name": "Coventry City FC",
@@ -11082,15 +11082,15 @@
           "crest": "https://crests.football-data.org/61.png"
         },
         "score": {
-          "winner": "AWAY_TEAM",
+          "winner": null,
           "duration": "REGULAR",
           "fullTime": {
-            "home": 0,
-            "away": 3
+            "home": null,
+            "away": null
           },
           "halfTime": {
-            "home": 0,
-            "away": 1
+            "home": null,
+            "away": null
           }
         },
         "odds": {
@@ -11228,7 +11228,14 @@
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11520,
+            "name": "Paul Tierney",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ]
       },
       {
         "area": {
@@ -23661,12 +23668,12 @@
               "tla": "ARS",
               "crest": "https://crests.football-data.org/57.png"
             },
-            "playedGames": 16,
+            "playedGames": 17,
             "form": null,
             "won": 11,
-            "draw": 4,
+            "draw": 5,
             "lost": 1,
-            "points": 37,
+            "points": 38,
             "goalsFor": 28,
             "goalsAgainst": 14,
             "goalDifference": 14
@@ -23801,8 +23808,8 @@
             "lost": 7,
             "points": 26,
             "goalsFor": 33,
-            "goalsAgainst": 29,
-            "goalDifference": 4
+            "goalsAgainst": 30,
+            "goalDifference": 3
           },
           {
             "position": 9,
@@ -23889,15 +23896,15 @@
               "tla": "NOT",
               "crest": "https://crests.football-data.org/351.png"
             },
-            "playedGames": 16,
+            "playedGames": 17,
             "form": null,
             "won": 4,
             "draw": 6,
-            "lost": 6,
+            "lost": 7,
             "points": 18,
             "goalsFor": 17,
-            "goalsAgainst": 21,
-            "goalDifference": -4
+            "goalsAgainst": 23,
+            "goalDifference": -6
           },
           {
             "position": 14,
@@ -23952,12 +23959,31 @@
             "draw": 1,
             "lost": 11,
             "points": 16,
-            "goalsFor": 17,
+            "goalsFor": 18,
             "goalsAgainst": 37,
-            "goalDifference": -20
+            "goalDifference": -19
           },
           {
             "position": 17,
+            "team": {
+              "id": 66,
+              "name": "Manchester United FC",
+              "shortName": "Man United",
+              "tla": "MUN",
+              "crest": "https://crests.football-data.org/66.png"
+            },
+            "playedGames": 17,
+            "form": null,
+            "won": 3,
+            "draw": 5,
+            "lost": 9,
+            "points": 14,
+            "goalsFor": 23,
+            "goalsAgainst": 35,
+            "goalDifference": -12
+          },
+          {
+            "position": 18,
             "team": {
               "id": 63,
               "name": "Fulham FC",
@@ -23976,7 +24002,26 @@
             "goalDifference": -12
           },
           {
-            "position": 18,
+            "position": 19,
+            "team": {
+              "id": 354,
+              "name": "Crystal Palace FC",
+              "shortName": "Crystal Palace",
+              "tla": "CRY",
+              "crest": "https://crests.football-data.org/354.png"
+            },
+            "playedGames": 17,
+            "form": null,
+            "won": 3,
+            "draw": 4,
+            "lost": 10,
+            "points": 13,
+            "goalsFor": 22,
+            "goalsAgainst": 38,
+            "goalDifference": -16
+          },
+          {
+            "position": 20,
             "team": {
               "id": 349,
               "name": "Ipswich Town FC",
@@ -23993,44 +24038,6 @@
             "goalsFor": 18,
             "goalsAgainst": 35,
             "goalDifference": -17
-          },
-          {
-            "position": 19,
-            "team": {
-              "id": 354,
-              "name": "Crystal Palace FC",
-              "shortName": "Crystal Palace",
-              "tla": "CRY",
-              "crest": "https://crests.football-data.org/354.png"
-            },
-            "playedGames": 16,
-            "form": null,
-            "won": 3,
-            "draw": 3,
-            "lost": 10,
-            "points": 12,
-            "goalsFor": 22,
-            "goalsAgainst": 38,
-            "goalDifference": -16
-          },
-          {
-            "position": 20,
-            "team": {
-              "id": 66,
-              "name": "Manchester United FC",
-              "shortName": "Man United",
-              "tla": "MUN",
-              "crest": "https://crests.football-data.org/66.png"
-            },
-            "playedGames": 16,
-            "form": null,
-            "won": 2,
-            "draw": 5,
-            "lost": 9,
-            "points": 11,
-            "goalsFor": 21,
-            "goalsAgainst": 35,
-            "goalDifference": -14
           }
         ]
       }
