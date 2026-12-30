@@ -7,7 +7,7 @@
       "count": 380,
       "first": "2026-08-21",
       "last": "2027-05-30",
-      "played": 173
+      "played": 180
     },
     "competition": {
       "id": 2021,
@@ -11458,11 +11458,11 @@
         },
         "id": 560712,
         "utcDate": "2026-12-30T19:30:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 18,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-30T00:20:25Z",
+        "lastUpdated": "2026-12-30T21:27:44Z",
         "homeTeam": {
           "id": 63,
           "name": "Fulham FC",
@@ -11478,21 +11478,28 @@
           "crest": "https://crests.football-data.org/57.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 2
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 2
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11585,
+            "name": "Craig Pawson",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ]
       },
       {
         "area": {
@@ -11517,11 +11524,11 @@
         },
         "id": 560713,
         "utcDate": "2026-12-30T19:30:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 18,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-30T00:20:25Z",
+        "lastUpdated": "2026-12-30T21:32:00Z",
         "homeTeam": {
           "id": 1076,
           "name": "Coventry City FC",
@@ -11537,21 +11544,28 @@
           "crest": "https://crests.football-data.org/402.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 3
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 2
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 14701,
+            "name": "Joshua Smith",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ]
       },
       {
         "area": {
@@ -11576,11 +11590,11 @@
         },
         "id": 560715,
         "utcDate": "2026-12-30T19:30:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 18,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-30T01:32:00Z",
+        "lastUpdated": "2026-12-30T21:32:00Z",
         "homeTeam": {
           "id": 67,
           "name": "Newcastle United FC",
@@ -11596,21 +11610,28 @@
           "crest": "https://crests.football-data.org/351.png"
         },
         "score": {
-          "winner": null,
+          "winner": "DRAW",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 2
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 0
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11430,
+            "name": "Simon Hooper",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ]
       },
       {
         "area": {
@@ -11635,11 +11656,11 @@
         },
         "id": 560717,
         "utcDate": "2026-12-30T19:30:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 18,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-30T00:20:25Z",
+        "lastUpdated": "2026-12-30T21:27:44Z",
         "homeTeam": {
           "id": 66,
           "name": "Manchester United FC",
@@ -11655,21 +11676,28 @@
           "crest": "https://crests.football-data.org/71.png"
         },
         "score": {
-          "winner": null,
+          "winner": "HOME_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 0
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 1,
+            "away": 0
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11494,
+            "name": "Stuart Attwell",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ]
       },
       {
         "area": {
@@ -11694,11 +11722,11 @@
         },
         "id": 560721,
         "utcDate": "2026-12-30T19:30:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 18,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-30T00:20:25Z",
+        "lastUpdated": "2026-12-30T21:35:12Z",
         "homeTeam": {
           "id": 354,
           "name": "Crystal Palace FC",
@@ -11714,21 +11742,28 @@
           "crest": "https://crests.football-data.org/bournemouth.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 2
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 0
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 113767,
+            "name": "Andrew Kitchen",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ]
       },
       {
         "area": {
@@ -11753,11 +11788,11 @@
         },
         "id": 560714,
         "utcDate": "2026-12-30T20:15:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 18,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-30T01:32:00Z",
+        "lastUpdated": "2026-12-30T22:24:16Z",
         "homeTeam": {
           "id": 58,
           "name": "Aston Villa FC",
@@ -11773,21 +11808,28 @@
           "crest": "https://crests.football-data.org/64.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 5
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 2,
+            "away": 1
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11423,
+            "name": "Andy Madley",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ]
       },
       {
         "area": {
@@ -11812,11 +11854,11 @@
         },
         "id": 560718,
         "utcDate": "2026-12-30T20:15:00Z",
-        "status": "TIMED",
+        "status": "FINISHED",
         "matchday": 18,
         "stage": "REGULAR_SEASON",
         "group": null,
-        "lastUpdated": "2026-12-30T00:20:25Z",
+        "lastUpdated": "2026-12-30T22:13:04Z",
         "homeTeam": {
           "id": 349,
           "name": "Ipswich Town FC",
@@ -11832,21 +11874,28 @@
           "crest": "https://crests.football-data.org/61.png"
         },
         "score": {
-          "winner": null,
+          "winner": "AWAY_TEAM",
           "duration": "REGULAR",
           "fullTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 4
           },
           "halfTime": {
-            "home": null,
-            "away": null
+            "home": 0,
+            "away": 1
           }
         },
         "odds": {
           "msg": "Activate Odds-Package in User-Panel to retrieve odds."
         },
-        "referees": []
+        "referees": [
+          {
+            "id": 11469,
+            "name": "Darren England",
+            "type": "REFEREE",
+            "nationality": "England"
+          }
+        ]
       },
       {
         "area": {
@@ -23689,15 +23738,15 @@
               "tla": "ARS",
               "crest": "https://crests.football-data.org/57.png"
             },
-            "playedGames": 17,
+            "playedGames": 18,
             "form": null,
-            "won": 11,
+            "won": 12,
             "draw": 5,
             "lost": 1,
-            "points": 38,
-            "goalsFor": 29,
-            "goalsAgainst": 15,
-            "goalDifference": 14
+            "points": 41,
+            "goalsFor": 31,
+            "goalsAgainst": 16,
+            "goalDifference": 15
           },
           {
             "position": 2,
@@ -23740,6 +23789,25 @@
           {
             "position": 4,
             "team": {
+              "id": 64,
+              "name": "Liverpool FC",
+              "shortName": "Liverpool",
+              "tla": "LIV",
+              "crest": "https://crests.football-data.org/64.png"
+            },
+            "playedGames": 18,
+            "form": null,
+            "won": 9,
+            "draw": 6,
+            "lost": 3,
+            "points": 33,
+            "goalsFor": 29,
+            "goalsAgainst": 19,
+            "goalDifference": 10
+          },
+          {
+            "position": 5,
+            "team": {
               "id": 341,
               "name": "Leeds United FC",
               "shortName": "Leeds United",
@@ -23757,45 +23825,7 @@
             "goalDifference": 13
           },
           {
-            "position": 5,
-            "team": {
-              "id": 64,
-              "name": "Liverpool FC",
-              "shortName": "Liverpool",
-              "tla": "LIV",
-              "crest": "https://crests.football-data.org/64.png"
-            },
-            "playedGames": 17,
-            "form": null,
-            "won": 8,
-            "draw": 6,
-            "lost": 3,
-            "points": 30,
-            "goalsFor": 24,
-            "goalsAgainst": 17,
-            "goalDifference": 7
-          },
-          {
             "position": 6,
-            "team": {
-              "id": 58,
-              "name": "Aston Villa FC",
-              "shortName": "Aston Villa",
-              "tla": "AVL",
-              "crest": "https://crests.football-data.org/58.png"
-            },
-            "playedGames": 17,
-            "form": null,
-            "won": 7,
-            "draw": 7,
-            "lost": 3,
-            "points": 28,
-            "goalsFor": 31,
-            "goalsAgainst": 23,
-            "goalDifference": 8
-          },
-          {
-            "position": 7,
             "team": {
               "id": 402,
               "name": "Brentford FC",
@@ -23803,18 +23833,18 @@
               "tla": "BRE",
               "crest": "https://crests.football-data.org/402.png"
             },
-            "playedGames": 17,
+            "playedGames": 18,
             "form": null,
-            "won": 6,
+            "won": 7,
             "draw": 8,
             "lost": 3,
-            "points": 26,
-            "goalsFor": 29,
-            "goalsAgainst": 17,
-            "goalDifference": 12
+            "points": 29,
+            "goalsFor": 32,
+            "goalsAgainst": 18,
+            "goalDifference": 14
           },
           {
-            "position": 8,
+            "position": 7,
             "team": {
               "id": 61,
               "name": "Chelsea FC",
@@ -23822,15 +23852,34 @@
               "tla": "CHE",
               "crest": "https://crests.football-data.org/61.png"
             },
-            "playedGames": 17,
+            "playedGames": 18,
             "form": null,
-            "won": 8,
+            "won": 9,
             "draw": 2,
             "lost": 7,
-            "points": 26,
-            "goalsFor": 33,
+            "points": 29,
+            "goalsFor": 37,
             "goalsAgainst": 30,
-            "goalDifference": 3
+            "goalDifference": 7
+          },
+          {
+            "position": 8,
+            "team": {
+              "id": 58,
+              "name": "Aston Villa FC",
+              "shortName": "Aston Villa",
+              "tla": "AVL",
+              "crest": "https://crests.football-data.org/58.png"
+            },
+            "playedGames": 18,
+            "form": null,
+            "won": 7,
+            "draw": 7,
+            "lost": 4,
+            "points": 28,
+            "goalsFor": 33,
+            "goalsAgainst": 28,
+            "goalDifference": 5
           },
           {
             "position": 9,
@@ -23841,18 +23890,37 @@
               "tla": "NEW",
               "crest": "https://crests.football-data.org/67.png"
             },
-            "playedGames": 17,
+            "playedGames": 18,
             "form": null,
             "won": 7,
-            "draw": 4,
+            "draw": 5,
             "lost": 6,
-            "points": 25,
-            "goalsFor": 26,
-            "goalsAgainst": 23,
+            "points": 26,
+            "goalsFor": 28,
+            "goalsAgainst": 25,
             "goalDifference": 3
           },
           {
             "position": 10,
+            "team": {
+              "id": 1044,
+              "name": "AFC Bournemouth",
+              "shortName": "Bournemouth",
+              "tla": "BOU",
+              "crest": "https://crests.football-data.org/bournemouth.png"
+            },
+            "playedGames": 18,
+            "form": null,
+            "won": 7,
+            "draw": 5,
+            "lost": 6,
+            "points": 26,
+            "goalsFor": 24,
+            "goalsAgainst": 23,
+            "goalDifference": 1
+          },
+          {
+            "position": 11,
             "team": {
               "id": 322,
               "name": "Hull City AFC",
@@ -23871,7 +23939,7 @@
             "goalDifference": 1
           },
           {
-            "position": 11,
+            "position": 12,
             "team": {
               "id": 73,
               "name": "Tottenham Hotspur FC",
@@ -23890,26 +23958,26 @@
             "goalDifference": 1
           },
           {
-            "position": 12,
+            "position": 13,
             "team": {
-              "id": 1044,
-              "name": "AFC Bournemouth",
-              "shortName": "Bournemouth",
-              "tla": "BOU",
-              "crest": "https://crests.football-data.org/bournemouth.png"
+              "id": 351,
+              "name": "Nottingham Forest FC",
+              "shortName": "Nottingham",
+              "tla": "NOT",
+              "crest": "https://crests.football-data.org/351.png"
             },
-            "playedGames": 17,
+            "playedGames": 18,
             "form": null,
-            "won": 6,
-            "draw": 5,
-            "lost": 6,
-            "points": 23,
-            "goalsFor": 22,
-            "goalsAgainst": 23,
-            "goalDifference": -1
+            "won": 4,
+            "draw": 7,
+            "lost": 7,
+            "points": 19,
+            "goalsFor": 19,
+            "goalsAgainst": 25,
+            "goalDifference": -6
           },
           {
-            "position": 13,
+            "position": 14,
             "team": {
               "id": 62,
               "name": "Everton FC",
@@ -23928,64 +23996,7 @@
             "goalDifference": -7
           },
           {
-            "position": 14,
-            "team": {
-              "id": 351,
-              "name": "Nottingham Forest FC",
-              "shortName": "Nottingham",
-              "tla": "NOT",
-              "crest": "https://crests.football-data.org/351.png"
-            },
-            "playedGames": 17,
-            "form": null,
-            "won": 4,
-            "draw": 6,
-            "lost": 7,
-            "points": 18,
-            "goalsFor": 17,
-            "goalsAgainst": 23,
-            "goalDifference": -6
-          },
-          {
             "position": 15,
-            "team": {
-              "id": 71,
-              "name": "Sunderland AFC",
-              "shortName": "Sunderland",
-              "tla": "SUN",
-              "crest": "https://crests.football-data.org/71.png"
-            },
-            "playedGames": 17,
-            "form": null,
-            "won": 4,
-            "draw": 5,
-            "lost": 8,
-            "points": 17,
-            "goalsFor": 16,
-            "goalsAgainst": 25,
-            "goalDifference": -9
-          },
-          {
-            "position": 16,
-            "team": {
-              "id": 1076,
-              "name": "Coventry City FC",
-              "shortName": "Coventry City",
-              "tla": "COV",
-              "crest": "https://crests.football-data.org/1076.png"
-            },
-            "playedGames": 17,
-            "form": null,
-            "won": 5,
-            "draw": 1,
-            "lost": 11,
-            "points": 16,
-            "goalsFor": 18,
-            "goalsAgainst": 37,
-            "goalDifference": -19
-          },
-          {
-            "position": 17,
             "team": {
               "id": 66,
               "name": "Manchester United FC",
@@ -23993,15 +24004,53 @@
               "tla": "MUN",
               "crest": "https://crests.football-data.org/66.png"
             },
-            "playedGames": 17,
+            "playedGames": 18,
             "form": null,
-            "won": 3,
+            "won": 4,
             "draw": 5,
             "lost": 9,
-            "points": 14,
-            "goalsFor": 23,
+            "points": 17,
+            "goalsFor": 25,
             "goalsAgainst": 35,
-            "goalDifference": -12
+            "goalDifference": -10
+          },
+          {
+            "position": 16,
+            "team": {
+              "id": 71,
+              "name": "Sunderland AFC",
+              "shortName": "Sunderland",
+              "tla": "SUN",
+              "crest": "https://crests.football-data.org/71.png"
+            },
+            "playedGames": 18,
+            "form": null,
+            "won": 4,
+            "draw": 5,
+            "lost": 9,
+            "points": 17,
+            "goalsFor": 16,
+            "goalsAgainst": 27,
+            "goalDifference": -11
+          },
+          {
+            "position": 17,
+            "team": {
+              "id": 1076,
+              "name": "Coventry City FC",
+              "shortName": "Coventry City",
+              "tla": "COV",
+              "crest": "https://crests.football-data.org/1076.png"
+            },
+            "playedGames": 18,
+            "form": null,
+            "won": 5,
+            "draw": 1,
+            "lost": 12,
+            "points": 16,
+            "goalsFor": 19,
+            "goalsAgainst": 40,
+            "goalDifference": -21
           },
           {
             "position": 18,
@@ -24012,15 +24061,15 @@
               "tla": "FUL",
               "crest": "https://crests.football-data.org/63.png"
             },
-            "playedGames": 17,
+            "playedGames": 18,
             "form": null,
             "won": 2,
             "draw": 7,
-            "lost": 8,
+            "lost": 9,
             "points": 13,
-            "goalsFor": 15,
-            "goalsAgainst": 27,
-            "goalDifference": -12
+            "goalsFor": 16,
+            "goalsAgainst": 29,
+            "goalDifference": -13
           },
           {
             "position": 19,
@@ -24031,15 +24080,15 @@
               "tla": "CRY",
               "crest": "https://crests.football-data.org/354.png"
             },
-            "playedGames": 17,
+            "playedGames": 18,
             "form": null,
             "won": 3,
             "draw": 4,
-            "lost": 10,
+            "lost": 11,
             "points": 13,
             "goalsFor": 23,
-            "goalsAgainst": 39,
-            "goalDifference": -16
+            "goalsAgainst": 41,
+            "goalDifference": -18
           },
           {
             "position": 20,
@@ -24050,15 +24099,15 @@
               "tla": "IPS",
               "crest": "https://crests.football-data.org/349.png"
             },
-            "playedGames": 17,
+            "playedGames": 18,
             "form": null,
             "won": 3,
             "draw": 4,
-            "lost": 10,
+            "lost": 11,
             "points": 13,
             "goalsFor": 18,
-            "goalsAgainst": 35,
-            "goalDifference": -17
+            "goalsAgainst": 39,
+            "goalDifference": -21
           }
         ]
       }
